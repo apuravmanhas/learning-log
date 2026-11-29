@@ -1,5 +1,16 @@
 # November 2026
 
+**2026-11-29**
+* **Hours:** 2
+* **Academic Studies (Universal Human Values — University Exam Revision):**
+  * Reviewed core modules of the Universal Human Values (UHV) syllabus ahead of the university exam:
+    1. *Value Education & Self-Exploration:* Revised natural acceptance, experiential validation, right understanding, and the balance between relationships and physical prosperity.
+    2. *Harmony in Self & Family:* Reviewed coexistence of the Self (`I`) and Body alongside foundational interpersonal values (trust, respect, care, guidance, gratitude).
+    3. *Harmony in Society & Nature:* Covered universal human goals (prosperity, fearlessness, coexistence), the four orders of nature, and ecological interconnectedness/self-regulation.
+    4. *Ethical Human Conduct:* Revisited holistic engineering ethics, value-guided decision-making, and sustainable technological systems.
+
+---
+
 **2026-11-28**
 * **Hours:** 2
 * **Academic Engineering (Professional Ethics — University Exam Quiz Practice):**
