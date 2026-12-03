@@ -1,5 +1,15 @@
 # December 2026
 
+**2026-12-03**
+* **Hours:** 1
+* **Academic & Professional Skills (Communication Skills — Theory Exam Revision):**
+  * Completed final theory-focused revision for the university Communication Skills examination:
+    1. *7 C's & Communication Principles:* Revised the 7 C's of effective communication (clarity, conciseness, completeness, correctness, concreteness, courtesy, consideration) and core theoretical models.
+    2. *Organizational Communication Flows:* Reviewed formal vs. informal (grapevine) networks alongside upward, downward, horizontal, and diagonal communication channels.
+    3. *Written Correspondence Theory:* Consolidated exam notes on formal letter/memo structures, technical report sections, and notice/agenda formats.
+
+---
+
 **2026-12-02**
 * **Hours:** 1
 * **Academic & Professional Skills (Communication Skills — Exam Revision):**
