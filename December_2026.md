@@ -1,5 +1,15 @@
 # December 2026
 
+**2026-12-04**
+* **Hours:** 1
+* **Academic & Professional Skills (Communication Skills — Final Exam Wrap-Up):**
+  * Completed final-pass revision for the university Communication Skills exam:
+    1. *Oral & Group Communication:* Reviewed group discussion (GD) dynamics, technical interview etiquette, and structured presentation delivery.
+    2. *Grammar & Comprehension:* Revised sentence correction, active/passive transformations, direct/indirect speech, and comprehension strategies.
+    3. *Quick-Recall Consolidation:* Ran through key definitions, communication barriers, and formal correspondence formats for exam readiness.
+
+---
+
 **2026-12-03**
 * **Hours:** 1
 * **Academic & Professional Skills (Communication Skills — Theory Exam Revision):**
