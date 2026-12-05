@@ -1,5 +1,16 @@
 # December 2026
 
+**2026-12-06**
+* **Hours:** 3
+* **Python Programming & Data Science (Full-Syllabus Revision):**
+  * Completed a structured 3-hour revision across core Python programming and scientific data libraries:
+    1. *Core Language & Data Structures:* Revised primitive types, collections (`list`, `tuple`, `dict`, `set`), mutability semantics, slicing, comprehensions, and loop control flow.
+    2. *Functions, Scope & Exceptions:* Reviewed argument passing (`*args`, `**kwargs`, defaults), `lambda` functions, recursion, `LEGB` scope rules, and `try` / `except` / `finally` exception handling.
+    3. *File I/O, OOP & Modularity:* Revisited context-managed file I/O (`with open(...)`), Python class/inheritance fundamentals, and module/package imports.
+    4. *Scientific Python Stack:* Reviewed NumPy `ndarray` slicing and vectorized aggregations, Pandas `DataFrame` indexing/filtering/`groupby`, and Matplotlib/Seaborn visualization workflows.
+
+---
+
 **2026-12-05**
 * **Hours:** 1
 * **Academic Engineering (Professional Ethics — University Exam Revision):**
