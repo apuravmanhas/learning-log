@@ -1,5 +1,15 @@
 # December 2026
 
+**2026-12-05**
+* **Hours:** 1
+* **Academic Engineering (Professional Ethics — University Exam Revision):**
+  * Completed a focused revision of Professional Ethics core concepts for university exams:
+    1. *Ethical Frameworks & Codes:* Revised foundational ethical theories alongside engineering/computing professional codes of conduct.
+    2. *Workplace Integrity & Risk:* Reviewed conflicts of interest, confidentiality obligations, whistleblowing criteria, and safety-critical accountability.
+    3. *IP, Privacy & Compliance:* Revisited intellectual property protections, software licensing, data privacy, and legal vs. ethical duties.
+
+---
+
 **2026-12-04**
 * **Hours:** 1
 * **Academic & Professional Skills (Communication Skills — Final Exam Wrap-Up):**
