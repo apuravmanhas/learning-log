@@ -1,5 +1,14 @@
 # December 2026
 
+**2026-12-07**
+* **Hours:** 1
+* **Academic Engineering (Professional Ethics — Case Studies & Social Responsibility):**
+  * Studied applied professional ethics scenarios and societal accountability principles:
+    1. *Decision-Making & Case Analysis:* Evaluated engineering ethics case studies covering safety-critical sign-offs, honest technical reporting, and resisting organizational pressure to cut corners.
+    2. *Societal & Technological Accountability:* Reviewed corporate social responsibility (CSR), fair technology access, environmental impact, and ethical duties in software deployment.
+
+---
+
 **2026-12-06**
 * **Hours:** 3
 * **Python Programming & Data Science (Full-Syllabus Revision):**
