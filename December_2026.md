@@ -1,5 +1,15 @@
 # December 2026
 
+**2026-12-08**
+* **Hours:** 1
+* **Python Programming & Libraries (`Python`, `Seaborn` & `Tkinter` — Exam Revision):**
+  * Completed a focused 1-hour revision across core Python, statistical plotting, and GUI development ahead of the university exam:
+    1. *Core Python Fundamentals:* Reviewed core data structures, functions/recursion, file I/O, and exception handling patterns.
+    2. *Statistical Visualization (`Seaborn`):* Revised statistical plots (`histplot`, `boxplot`, `violinplot`, `swarmplot`, `scatterplot`, `heatmap`), `hue` categorical grouping, and palette/theme customization.
+    3. *Desktop GUI (`Tkinter`):* Reviewed root window initialization (`Tk()`, `mainloop()`), core widgets (`Label`, `Entry`, `Button`, `Frame`), layout geometry managers (`pack`, `grid`, `place`), and event callbacks.
+
+---
+
 **2026-12-07**
 * **Hours:** 1
 * **Academic Engineering (Professional Ethics — Case Studies & Social Responsibility):**
