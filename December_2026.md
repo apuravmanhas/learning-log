@@ -1,5 +1,15 @@
 # December 2026
 
+**2026-12-09**
+* **Hours:** 2
+* **Scientific Python & Visualization (`NumPy` & `Matplotlib`):**
+  * Practiced numerical array computing and publication-style plotting workflows in sequential order:
+    1. *NumPy Array Creation & Slicing:* Worked with 1D/2D `ndarray` creation (`array`, `arange`, `linspace`, `zeros`, `ones`, `reshape`), array attributes (`shape`, `ndim`, `dtype`), slicing, and boolean indexing.
+    2. *Vectorized Math & Statistics:* Applied broadcasting, element-wise operations, linear algebra primitives (`dot`), and axis-level mathematical/statistical aggregations (`sum`, `mean`, `median`, `std`, `var`).
+    3. *Matplotlib Plotting & OOP API:* Built line, bar, scatter, histogram, and pie visualizations via `pyplot` and `Figure`/`Axes` (`plt.subplots()`), customizing axis limits, legends, annotations, and multi-panel layouts.
+
+---
+
 **2026-12-08**
 * **Hours:** 1
 * **Python Programming & Libraries (`Python`, `Seaborn` & `Tkinter` — Exam Revision):**
