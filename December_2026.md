@@ -1,5 +1,15 @@
 # December 2026
 
+**2026-12-10**
+* **Hours:** 1
+* **Academic Research (Critical Research Methodology — MCQ Practice & Exam Prep):**
+  * Completed timed MCQ practice and concept drills for the university Research Methodology examination:
+    1. *Research Design & Problem Formulation:* Practiced questions on exploratory, descriptive, and experimental research designs alongside structured literature review techniques.
+    2. *Sampling, Variables & Measurement:* Drilled probability vs. non-probability sampling strategies, variable classifications, and construct validity vs. reliability metrics.
+    3. *Hypothesis Testing & Research Integrity:* Reviewed null/alternative hypotheses, Type I/II errors, significance levels, academic citation rules, and plagiarism avoidance.
+
+---
+
 **2026-12-09**
 * **Hours:** 2
 * **Scientific Python & Visualization (`NumPy` & `Matplotlib`):**
