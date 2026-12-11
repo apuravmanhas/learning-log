@@ -1,5 +1,15 @@
 # December 2026
 
+**2026-12-11**
+* **Hours:** 1
+* **Academic Research (Critical Research Methodology — Extended Revision):**
+  * Continued Critical Research Methodology exam preparation with focus on source appraisal, measurement scales, and analytical rigor:
+    1. *Critical Appraisal & Bias Identification:* Reviewed techniques for evaluating research claims, identifying methodological gaps, and mitigating selection, confirmation, and measurement biases.
+    2. *Data Instruments & Measurement Scales:* Revised primary vs. secondary data collection methods alongside nominal, ordinal, interval, and ratio measurement scales.
+    3. *Data Analysis & Research Reporting:* Revisited parametric vs. non-parametric test selection criteria, result interpretation, and standard technical paper/thesis structuring.
+
+---
+
 **2026-12-10**
 * **Hours:** 1
 * **Academic Research (Critical Research Methodology — MCQ Practice & Exam Prep):**
